@@ -1,4 +1,4 @@
-## Steps to make a release
+Steps to make a release:
 
 * Run `make doc` (you'll need [tomdoc.sh](https://github.com/tests-always-included/tomdoc.sh))
 * Update the `CHANGELOG.md`
