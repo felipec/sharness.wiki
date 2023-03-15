@@ -7,7 +7,7 @@ Every test script is a standalone script that can be run on it's own (e.g. `./te
 Moreover, because the tests scripts follow the [
 Test Anything Protocol](https://en.wikipedia.org/wiki/Test_Anything_Protocol), they can be run with [prove](https://perldoc.perl.org/prove)—or any other TAP consumer—which can run the tests in parallel, and produce nice summaries.
 
-Alternatively, test results are stored in a `test-results` directory which can be parse with the provided `aggregate-results.sh` script, which can be run at the end of every `make` run.
+Alternatively, test results are stored in a `test-results` directory which can be parsed with the provided `aggregate-results.sh` script, that can be run at the end of every `make` run.
 
 If the tests fail, the `test-results` remain available, along with the trash directories, which is where the output of tests are temporarily stored.
 
